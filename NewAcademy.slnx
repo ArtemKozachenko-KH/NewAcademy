@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="NewAcademy/NewAcademy.vcxproj" Id="dd68c181-5cd8-4452-803c-7ce44d006313" />
+</Solution>
